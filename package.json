@@ -1,0 +1,17 @@
+{
+  "name": "local-tic-tac-toe-lab",
+  "version": "1.0.0",
+  "description": "A complete lab for building and running a tic-tac-toe game on a local Node.js web server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "web-server",
+    "tic-tac-toe",
+    "lab"
+  ],
+  "author": "",
+  "license": "MIT"
+}

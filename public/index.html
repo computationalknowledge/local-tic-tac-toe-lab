@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Local Tic-Tac-Toe Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-labelledby="game-title">
+      <section class="game-panel">
+        <div class="game-header">
+          <p class="eyebrow">Local Node.js Web Game</p>
+          <h1 id="game-title">Tic-Tac-Toe</h1>
+          <p id="status" class="status" aria-live="polite">Player X starts.</p>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Tic-tac-toe board">
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 1" data-index="0"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 2" data-index="1"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 3" data-index="2"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 1" data-index="3"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 2" data-index="4"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 3" data-index="5"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 1" data-index="6"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 2" data-index="7"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 3" data-index="8"></button>
+        </div>
+
+        <div class="actions">
+          <button id="reset" class="reset-button" type="button">New game</button>
+        </div>
+      </section>
+
+      <aside class="score-panel" aria-label="Scoreboard">
+        <h2>Scoreboard</h2>
+        <dl>
+          <div>
+            <dt>Player X</dt>
+            <dd id="score-x">0</dd>
+          </div>
+          <div>
+            <dt>Player O</dt>
+            <dd id="score-o">0</dd>
+          </div>
+          <div>
+            <dt>Draws</dt>
+            <dd id="score-draw">0</dd>
+          </div>
+        </dl>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
